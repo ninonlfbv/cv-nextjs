@@ -3,6 +3,7 @@ import cvData from "../data/cv.json";
 import type { CvData } from "../types/cv";
 
 const cv: CvData = cvData;
+const basePath = "/cv-nextjs";
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
                 {cv.profile.photo && (
                     <div className="mb-4 rounded-full bg-emerald-800/10 p-1 dark:bg-emerald-400/10">
                       <Image
-                          src={cv.profile.photo}
+                          src={`${basePath}${cv.profile.photo}`}
                           alt={`Photo de profil de ${cv.profile.fullName}`}
                           width={136}
                           height={136}
@@ -248,7 +249,7 @@ export default function Home() {
                             >
                               {skill.icon && (
                                   <img
-                                      src={skill.icon}
+                                      src={`${basePath}${skill.icon}`}
                                       alt=""
                                       width={18}
                                       height={18}
