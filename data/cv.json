@@ -1,0 +1,228 @@
+{
+  "profile": {
+    "fullName": "Ninon Lefebvre",
+    "title": "CV Ninon Lefebvre",
+    "summary": "",
+    "age": "20",
+    "location": "pas-de-calais (62)",
+    "mobility": "véhiculée",
+    "photo": "/photo_cv.webp",
+    "contact": {
+      "phone": "07 67 49 95 97",
+      "email": "ninonlfbv@gmail.com",
+      "github": "https://github.com/ninonlfbv",
+      "linkedin": "https://www.linkedin.com/in/ninon-lefebvre-575683360/"
+    }
+  },
+  "skills": [
+    {
+      "category": "Web",
+      "items": [
+        {
+          "name": "HTML",
+          "icon": "/icons/html.webp"
+        },
+        {
+          "name": "CSS",
+          "icon": "/icons/css.webp"
+        },
+        {
+          "name": "PHP",
+          "icon": "/icons/php.webp"
+        },
+        {
+          "name": "Laravel",
+          "icon": "/icons/laravel.webp"
+        },
+        {
+          "name": "Typescript",
+          "icon": "/icons/typescript.webp"
+        },{
+          "name": "Angular",
+          "icon": "/icons/angular.webp"
+        },
+        {
+          "name": "Ionic",
+          "icon": "/icons/ionic.webp"
+        },
+        {
+          "name": "React",
+          "icon": "/icons/react.webp"
+        },
+        {
+          "name": "Spring",
+          "icon": "/icons/spring.webp"
+        }
+      ]
+    },
+    {
+      "category": "Programmation",
+      "items": [
+        {
+          "name": "Java/JavaFX",
+          "icon": "/icons/java.webp"
+        },
+        {
+          "name": "Python",
+          "icon": "/icons/python.webp"
+        }
+      ]
+    },
+    {
+      "category": "Tests",
+      "items": [
+        {
+          "name": "JUnit",
+          "icon": "/icons/junit.webp"
+        },
+        {
+          "name": "Jmeter",
+          "icon": "/icons/jmeter.webp"
+        },
+        {
+          "name": "Rest Assured",
+          "icon": "/icons/restassured.webp"
+        },
+        {
+          "name": "Selenium",
+          "icon": "/icons/selenium.webp"
+        }
+      ]
+    },
+    {
+      "category": "Bases de données",
+      "items": [
+        {
+          "name": "SQL",
+          "icon": "/icons/sql.webp"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "/icons/postgresql.webp"
+        },
+        {
+          "name": "Pl/SQL",
+          "icon": "/icons/plsql.webp"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "/icons/mongodb.webp"
+        },
+        {
+          "name": "neo4j",
+          "icon": "/icons/neo4j.webp"
+        }
+      ]
+    },
+    {
+      "category": "Systèmes et environnements",
+      "items": [
+        {
+          "name": "Linux",
+          "icon": "/icons/linux.webp"
+        },
+        {
+          "name": "Bash",
+          "icon": "/icons/bash.webp"
+        },
+        {
+          "name": "Podman",
+          "icon": "/icons/podman.webp"
+        }
+
+      ]
+    },
+    {
+      "category": "Outils et gestion de versions",
+      "items": [
+        {
+          "name": "Eclipse",
+          "icon": "/icons/eclipse.webp"
+        },
+        {
+          "name": "VS Code",
+          "icon": "/icons/vscode.webp"
+        },
+        {
+          "name": "Intellij",
+          "icon": "/icons/intellij.svg"
+        },
+        {
+          "name": "Phpstorm",
+          "icon": "/icons/phpstorm.webp"
+        },
+        {
+          "name": "Webstorm",
+          "icon": "/icons/webstorm.webp"
+        },
+        {
+          "name": "Pycharm",
+          "icon": "/icons/pycharm.webp"
+        },
+        {
+          "name": "Git",
+          "icon": "/icons/git.webp"
+        }
+      ]
+    }
+
+  ],
+  "experiencesAndProjects": [
+    {
+      "title": "Stage AHNAC (groupe hospitalier)",
+      "period": "avril - juin 2026",
+      "description": "Traitement de données, requêtes SQL/HQL, analyse avec QlikSense, scripts PowerShel"
+    },
+    {
+      "title": "Marathon du Web",
+      "period": "Décembre 2025",
+      "description": "développement en équipe d’un blog musical avec Laravel en 48H"
+    },
+    {
+      "title": "Compétition de programmation",
+      "period": "avril 2026",
+      "description": " résolution de problèmes algorithmiques en anglais avec un temps limité (Python)"
+    },
+    {
+      "title": "Tutrice étudiante",
+      "period": "2025-2026",
+      "description": "accompagnement des étudiants de\npremière année en informatique"
+    },
+    {
+      "title": "Création d’une entreprise événementielle fictive",
+      "period": "décembre 2024",
+      "description": "gestion organisationnelle et créative (HTML, CSS, Pestel et Swot)"
+    },
+    {
+      "title": "Méditrack",
+      "period": "avril 2026",
+      "description": "création d'un site de prise de rendez-vous médicaux et de gestions d'emploi du temps de praticiens (Laravel)"
+    }
+
+  ],
+  "education": [
+    {
+      "degree": "BUT informatique (3e année)",
+      "institution": "IUT de Lens",
+      "period": "Septembre 2024 - actuellement",
+      "details": "parcours développment d'applications"
+    },
+    {
+      "degree": "Baccalauréat général",
+      "institution": "Lycée Baudimont, Arras 62000",
+      "period": "Juillet 2024",
+      "details": "Spécialités mathématiques, numérique et sciences informatiques"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Français",
+      "level": "langue maternelle"
+    },
+    {
+      "name": "Anglais",
+      "level": "anglais technique"
+    }
+  ],
+  "interests": ["formule 1","animaux","escape game et jeux de société" ]
+}
