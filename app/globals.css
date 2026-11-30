@@ -7,3 +7,20 @@
 body {
   font-family: var(--font-sans);
 }
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1c1917 !important;
+    font-size: 11pt;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
