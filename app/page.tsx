@@ -247,15 +247,10 @@ export default function Home() {
                                 key={skill.name}
                                 className="inline-flex items-center gap-2 rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-sm font-medium text-[#67645e] transition-colors hover:border-emerald-800/40 dark:border-stone-800 dark:bg-stone-950 dark:text-stone-200 dark:hover:border-emerald-400/40"
                             >
-                              {skill.icon && (
-                                  <img
-                                      src={`${basePath}${skill.icon}`}
-                                      alt=""
-                                      width={18}
-                                      height={18}
-                                      className="h-4.5 w-4.5 shrink-0 object-contain"
-                                  />
-                              )}
+                              <span
+                                  aria-hidden="true"
+                                  className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-800 dark:bg-emerald-400"
+                              />
                               <span>{skill.name}</span>
                             </li>
                         ))}
