@@ -14,6 +14,14 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="fr">
+        <head>
+            <link
+                rel="preload"
+                as="image"
+                href="/cv-nextjs/photo_cv.webp"
+                fetchPriority="high"
+            />
+        </head>
         <body className="min-h-screen bg-stone-100 text-[#67645e] antialiased transition-colors dark:bg-stone-950 dark:text-stone-100">
         {children}
         </body>
