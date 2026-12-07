@@ -20,7 +20,7 @@ export default function Home() {
                           alt={`Photo de profil de ${cv.profile.fullName}`}
                           width={136}
                           height={136}
-                          loading="eager"
+                          priority
                           className="h-34 w-34 rounded-full border border-emerald-800/20 object-cover dark:border-emerald-400/30"
                       />
                     </div>
