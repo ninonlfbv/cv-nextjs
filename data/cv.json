@@ -4,7 +4,7 @@
     "title": "CV Ninon Lefebvre",
     "summary": "",
     "age": "20",
-    "location": "pas-de-calais (62)",
+    "location": "Pas-de-calais (62)",
     "mobility": "véhiculée",
     "photo": "/photo_cv.webp",
     "contact": {
@@ -171,32 +171,32 @@
     {
       "title": "Stage AHNAC (groupe hospitalier)",
       "period": "avril - juin 2026",
-      "description": "Traitement de données, requêtes SQL/HQL, analyse avec QlikSense, scripts PowerShel"
+      "description": "Traitement de données, requêtes SQL/HQL, analyse avec QlikSense, scripts PowerShell"
     },
     {
       "title": "Marathon du Web",
       "period": "Décembre 2025",
-      "description": "développement en équipe d’un blog musical avec Laravel en 48H"
+      "description": "Développement en équipe d’un blog musical avec Laravel en 48H"
     },
     {
       "title": "Compétition de programmation",
       "period": "avril 2026",
-      "description": " résolution de problèmes algorithmiques en anglais avec un temps limité (Python)"
+      "description": " Résolution de problèmes algorithmiques en anglais avec un temps limité (Python)"
     },
     {
       "title": "Tutrice étudiante",
       "period": "2025-2026",
-      "description": "accompagnement des étudiants de\npremière année en informatique"
+      "description": "Accompagnement des étudiants de\npremière année en informatique"
     },
     {
       "title": "Création d’une entreprise événementielle fictive",
       "period": "décembre 2024",
-      "description": "gestion organisationnelle et créative (HTML, CSS, Pestel et Swot)"
+      "description": "Gestion organisationnelle et créative (HTML, CSS, Pestel et Swot)"
     },
     {
       "title": "Méditrack",
       "period": "avril 2026",
-      "description": "création d'un site de prise de rendez-vous médicaux et de gestions d'emploi du temps de praticiens (Laravel)"
+      "description": "Création d'un site de prise de rendez-vous médicaux et de gestions d'emploi du temps de praticiens (Laravel)"
     }
 
   ],
